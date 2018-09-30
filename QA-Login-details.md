@@ -1,3 +1,3 @@
-server: http://qacrm.herokuapp.com/login
-username: heather
-password: heather
+* server: http://qacrm.herokuapp.com/login
+* username: heather
+* password: heather
